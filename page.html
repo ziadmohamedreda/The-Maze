@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men Perfumes | The Maze</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="shop.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+
+  <!-- Sidebar menu -->
+  <div class="main_box">
+    <input type="checkbox" id="check">
+    <div class="btn_one">
+      <label for="check"><i class="fas fa-bars"></i></label>
+    </div>
+    <div class="sidebar_menu">
+      <div class="logo">
+        <a href="index.html"><img src="img/logo-white.png" alt="The Maze logo"></a>
+      </div>
+      <div class="btn_two">
+        <label for="check"><i class="fas fa-times"></i></label>
+      </div>
+      <div class="menu">
+        <ul>
+          <li><i class="fas fa-house"></i><a href="index.html">Home</a></li>
+          <li><i class="fas fa-bag-shopping"></i><a href="page.html">Men</a></li>
+          <li><i class="fas fa-bag-shopping"></i><a href="women.html">Women</a></li>
+          <li><i class="fas fa-phone-volume"></i><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="social_media">
+        <ul>
+          <a href="https://www.facebook.com/profile.php?id=61570088049148"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/the_maze_11"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@the.maze.world"><i class="fab fa-tiktok"></i></a>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Products (filled by shop.js) -->
+  <div class="container">
+    <h3 class="title">Men Perfume Shop</h3>
+    <div class="products-container" id="products"></div>
+  </div>
+
+  <!-- Popup (filled by shop.js) -->
+  <div class="products-preview" id="preview-overlay"></div>
+
+</body>
+</html>
